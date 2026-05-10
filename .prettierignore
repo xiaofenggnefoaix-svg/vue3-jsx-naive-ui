@@ -1,0 +1,9 @@
+dist
+node_modules
+.idea
+.vscode
+src/auto-imports.d.ts
+src/components.d.ts
+yarn.lock
+*.log
+*.err
