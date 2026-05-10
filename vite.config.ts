@@ -8,10 +8,12 @@ import { NaiveUiResolver } from 'unplugin-vue-components/resolvers'
 import { defineConfig, loadEnv } from 'vite'
 
 export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, process.cwd(), '')
+  const envDir = fileURLToPath(new URL('./env', import.meta.url))
+  const env = loadEnv(mode, envDir, '')
   const apiBaseUrl = env.VITE_API_BASE_URL || '/api'
 
   return {
+    envDir,
     plugins: [
       vue(),
       vueJsx(),

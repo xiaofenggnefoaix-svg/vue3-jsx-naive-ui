@@ -183,13 +183,13 @@ import { Home } from '@/icons'
 
 ## 环境配置
 
-环境文件：
+环境文件统一放在 `env/` 文件夹下，Vite 已在 `vite.config.ts` 中配置 `envDir`：
 
 ```text
-.env
-.env.development
-.env.test
-.env.production
+env/.env
+env/.env.development
+env/.env.test
+env/.env.production
 ```
 
 统一读取入口在 `src/config/env.ts`：
